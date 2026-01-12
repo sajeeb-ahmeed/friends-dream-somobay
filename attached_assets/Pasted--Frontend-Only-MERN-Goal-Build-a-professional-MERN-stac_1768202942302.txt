@@ -1,0 +1,259 @@
+(Frontend Only – MERN)
+
+Goal
+Build a professional MERN stack frontend (React only) for an “ই-সমবায় (E-Cooperative) Management System”.
+This task is UI/UX + component architecture only.
+No backend, no API, no authentication logic, no database.
+
+Tech Stack (Strict)
+
+React.js (Vite or CRA)
+
+JavaScript (ES6)
+
+Tailwind CSS
+
+React Router
+
+Reusable component architecture
+
+Responsive design (desktop-first, mobile-friendly)
+
+Design Requirements
+
+Clean admin dashboard UI
+
+Sidebar navigation + top navbar
+
+Bangla language UI (labels, menus, headings)
+
+Modern fintech/admin look
+
+Consistent spacing, typography, icons
+
+Use dummy/static data where needed
+
+Tables with pagination UI (static)
+
+Modal forms for create/edit
+
+Print/PDF buttons (UI only)
+
+Application Pages & Components
+1. Authentication UI (UI only)
+
+Login Page
+
+Role display (Admin / Super Admin)
+
+2. Dashboard
+
+Summary cards:
+
+মোট সদস্য
+
+মোট শেয়ার
+
+মোট ঋণ
+
+মোট সঞ্চয়
+
+আজকের জমা
+
+আজকের খরচ
+
+Recent transactions table (static)
+
+3. সদস্য ব্যবস্থাপনা
+
+সদস্য ভর্তি ফর্ম:
+
+ব্যক্তিগত তথ্য
+
+ছবি আপলোড UI
+
+স্বাক্ষর আপলোড UI
+
+নমিনি তথ্য ও ছবি
+
+সদস্য তালিকা (table)
+
+সদস্য প্রোফাইল ডিটেইল পেজ
+
+Edit / View buttons
+
+4. শেয়ার ব্যবস্থাপনা
+
+শেয়ার গ্রহণ ফর্ম
+
+শেয়ার ফেরত ফর্ম
+
+লভ্যাংশ দেখানোর UI
+
+লভ্যাংশ উত্তোলন বাটন
+
+5. ঋণ ব্যবস্থাপনা
+
+ঋণ প্রদান ফর্ম
+
+দৈনিক / সাপ্তাহিক / মাসিক নির্বাচন
+
+লাভের হার
+
+কিস্তির সংখ্যা
+
+কিস্তি তালিকা UI
+
+কিস্তি আদায় ফর্ম
+
+6. আমানত ব্যবস্থাপনা
+
+মেয়াদী আমানত (FDR)
+
+নতুন FDR ফর্ম
+
+মুনাফা হিসাব UI
+
+উত্তোলন বাটন
+
+সঞ্চয় আমানত
+
+দৈনিক / সাপ্তাহিক / মাসিক সঞ্চয় ফর্ম
+
+সঞ্চয় উত্তোলন UI
+
+7. হাওলাত / কর্জ
+
+গ্রহণ ফর্ম
+
+ফেরত ফর্ম
+
+লেনদেন তালিকা
+
+8. রাজস্ব ও খাত ব্যবস্থাপনা
+
+ব্যাংক জমা / উত্তোলন UI
+
+আয় / ব্যয় ফর্ম
+
+আসবাবপত্র / অফিস ভাড়া
+
+খাত তৈরি ও তালিকা পেজ
+
+9. সকল লেনদেন
+
+Filter UI:
+
+লেনদেনের ধরণ
+
+তারিখ
+
+অবস্থা
+
+Transaction table
+
+Print / PDF button (UI only)
+
+10. রিপোর্ট সেকশন
+
+দৈনিক / সাপ্তাহিক / মাসিক রিপোর্ট পেজ
+
+জমা-খরচ সারাংশ
+
+বার্ষিক অডিট রিপোর্ট UI
+
+PDF / Print buttons
+
+11. কিস্তি ও সঞ্চয় আদায় ফর্ম
+
+Daily / Weekly / Monthly form UI
+
+Overdue installment form
+
+12. SMS Notification UI
+
+SMS toggle switch
+
+SMS preview template box
+
+13. Admin Management
+
+Admin create form
+
+Admin list
+
+Password change modal
+
+Role badge UI
+
+14. Admin Permission Control
+
+Permission matrix UI
+
+Toggle switches per feature
+
+Super Admin bypass note
+
+15. গ্রুপ ও কেন্দ্র ব্যবস্থাপনা
+
+Group create/edit
+
+Center create/edit
+
+List view
+
+16. Audit & Documents
+
+Audit info form
+
+File/image upload UI
+
+Audit history list
+
+17. Holiday Management
+
+Holiday create form
+
+Calendar-style list
+
+Transaction disabled notice UI
+
+18. Meeting & Committee
+
+Meeting create form
+
+Attendance list UI
+
+Committee member table
+
+19. Notice Board
+
+Create notice form
+
+Notice list
+
+Priority badge
+
+Folder Structure Requirement
+src/
+ ├─ components/
+ ├─ pages/
+ ├─ layouts/
+ ├─ routes/
+ ├─ data/ (mock data)
+ ├─ assets/
+ └─ App.jsx
+
+Output Expectations
+
+Fully running React frontend
+
+Clean reusable components
+
+Tailwind-based styling
+
+Bangla UI text everywhere
+
+No backend assumptions
+
+No placeholder lorem text; use meaningful Bangla labels
