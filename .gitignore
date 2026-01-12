@@ -4,7 +4,9 @@ dist
 .local
 .replit
 .DS_Store
+.replit
+.env
 server/public
 vite.config.ts.*
 *.tar.gz
-
+ 
