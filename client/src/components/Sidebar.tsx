@@ -1,15 +1,15 @@
 import { Link, useLocation } from "wouter";
 import { cn } from "@/lib/utils";
-import { 
-  LayoutDashboard, 
-  Users, 
-  PieChart, 
-  Banknote, 
-  PiggyBank, 
-  Receipt, 
-  Bell, 
+import {
+  LayoutDashboard,
+  Users,
+  PieChart,
+  Banknote,
+  PiggyBank,
+  Receipt,
+  Bell,
   Settings,
-  Menu
+  Menu,
 } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
@@ -37,9 +37,11 @@ export function Sidebar() {
           <div className="h-8 w-8 bg-primary rounded-lg flex items-center justify-center text-primary-foreground">
             <Banknote className="h-5 w-5" />
           </div>
-          ই-সমবায়
+          ফ্রেন্ডস ড্রিম সমবায়
         </h1>
-        <p className="text-xs text-muted-foreground mt-2 pl-10">সমবায় ব্যবস্থাপনা সিস্টেম</p>
+        <p className="text-xs text-muted-foreground mt-2 pl-10">
+          সমবায় ব্যবস্থাপনা সিস্টেম
+        </p>
       </div>
 
       <nav className="flex-1 px-4 py-6 space-y-1.5 overflow-y-auto">
@@ -56,7 +58,14 @@ export function Sidebar() {
                 )}
                 onClick={() => setOpen(false)}
               >
-                <item.icon className={cn("h-5 w-5", isActive ? "text-primary-foreground" : "text-muted-foreground")} />
+                <item.icon
+                  className={cn(
+                    "h-5 w-5",
+                    isActive
+                      ? "text-primary-foreground"
+                      : "text-muted-foreground"
+                  )}
+                />
                 {item.name}
               </div>
             </Link>
@@ -88,7 +97,7 @@ export function Sidebar() {
       {/* Mobile Sidebar */}
       <div className="lg:hidden p-4 flex items-center justify-between bg-card border-b shadow-sm">
         <div className="flex items-center gap-2 font-bold text-primary text-xl">
-           <Banknote className="h-6 w-6" /> ই-সমবায়
+          <Banknote className="h-6 w-6" /> ই-সমবায়
         </div>
         <Sheet open={open} onOpenChange={setOpen}>
           <SheetTrigger asChild>
